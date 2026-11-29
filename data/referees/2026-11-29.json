@@ -1,0 +1,18 @@
+{
+  "schema": "bethero-nba-referees/1",
+  "slate_et": "2026-11-29",
+  "seen_at": "2026-11-29T23:22:00+08:00",
+  "source": "Eric's screenshot of the referee-assignments page (scrolled past the date; it lists the platform's 9 games plus LAC@GSW), phone clock 11:22 (12-hour display; 23:22 Taipei = 10:22 ET on 11-29, after the 10:00 ET time rule). 10 games",
+  "games": [
+    "LAL@MEM",
+    "BOS@SAS",
+    "PHX@UTA",
+    "MIA@CLE",
+    "ORL@DET",
+    "ATL@NYK",
+    "DEN@TOR",
+    "NOP@POR",
+    "LAC@GSW",
+    "MIN@SAC"
+  ]
+}
