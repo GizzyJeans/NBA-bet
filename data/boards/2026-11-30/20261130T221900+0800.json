@@ -1,0 +1,157 @@
+{
+  "schema": "bethero-nba-board/1",
+  "slate_et": "2026-11-30",
+  "platform_ts": "2026-11-30T22:19:00+08:00",
+  "ts_source": "screenshot_clock",
+  "source": "Eric's platform screenshot, phone clock 10:19 (12-hour display; 22:19 Taipei on 11-30: the image arrived at 22:20, the referee page beside it is dated November 30, and the platform lists only 12-01 games). Header NBA 美國職業籃球(7), all in view. The platform prints NO for NOP. Zoomed: handicaps 4+25 on CHA, 2-25 on DET, 9+50 on OKC (away), 7-25 on HOU, 3+25 on BOS (away), 13-50 on SAS (away), 2.5 on NO (away); all totals 0.940/0.940; moneylines WAS 1.400/CHA 0.640, DEN 1.030/DET 0.860, LAL 1.920/HOU 0.400, BOS 0.710/DAL 1.240, NO 0.700/SAC 1.260",
+  "transcribed_by": "Claude",
+  "games": [
+    {
+      "tip": "2026-12-01T08:05:00+08:00",
+      "home": "CHA",
+      "away": "WAS",
+      "handicap": {
+        "text": "4+25",
+        "row": "home",
+        "price_home": 0.95,
+        "price_away": 0.95
+      },
+      "total": {
+        "text": "大214+50",
+        "price_over": 0.94,
+        "price_under": 0.94
+      },
+      "moneyline": {
+        "price_home": 0.64,
+        "price_away": 1.4
+      },
+      "unresolved": []
+    },
+    {
+      "tip": "2026-12-01T08:05:00+08:00",
+      "home": "DET",
+      "away": "DEN",
+      "handicap": {
+        "text": "2-25",
+        "row": "home",
+        "price_home": 0.95,
+        "price_away": 0.95
+      },
+      "total": {
+        "text": "大218.5",
+        "price_over": 0.94,
+        "price_under": 0.94
+      },
+      "moneyline": {
+        "price_home": 0.86,
+        "price_away": 1.03
+      },
+      "unresolved": []
+    },
+    {
+      "tip": "2026-12-01T08:35:00+08:00",
+      "home": "BKN",
+      "away": "OKC",
+      "handicap": {
+        "text": "9+50",
+        "row": "away",
+        "price_home": 0.95,
+        "price_away": 0.95
+      },
+      "total": {
+        "text": "大225平",
+        "price_over": 0.94,
+        "price_under": 0.94
+      },
+      "moneyline": {
+        "price_home": "-",
+        "price_away": "-"
+      },
+      "unresolved": []
+    },
+    {
+      "tip": "2026-12-01T08:35:00+08:00",
+      "home": "HOU",
+      "away": "LAL",
+      "handicap": {
+        "text": "7-25",
+        "row": "home",
+        "price_home": 0.95,
+        "price_away": 0.95
+      },
+      "total": {
+        "text": "大221.5",
+        "price_over": 0.94,
+        "price_under": 0.94
+      },
+      "moneyline": {
+        "price_home": 0.4,
+        "price_away": 1.92
+      },
+      "unresolved": []
+    },
+    {
+      "tip": "2026-12-01T09:05:00+08:00",
+      "home": "DAL",
+      "away": "BOS",
+      "handicap": {
+        "text": "3+25",
+        "row": "away",
+        "price_home": 0.95,
+        "price_away": 0.95
+      },
+      "total": {
+        "text": "大218+50",
+        "price_over": 0.94,
+        "price_under": 0.94
+      },
+      "moneyline": {
+        "price_home": 1.24,
+        "price_away": 0.71
+      },
+      "unresolved": []
+    },
+    {
+      "tip": "2026-12-01T09:05:00+08:00",
+      "home": "MIL",
+      "away": "SAS",
+      "handicap": {
+        "text": "13-50",
+        "row": "away",
+        "price_home": 0.95,
+        "price_away": 0.95
+      },
+      "total": {
+        "text": "大224.5",
+        "price_over": 0.94,
+        "price_under": 0.94
+      },
+      "moneyline": {
+        "price_home": "-",
+        "price_away": "-"
+      },
+      "unresolved": []
+    },
+    {
+      "tip": "2026-12-01T11:05:00+08:00",
+      "home": "SAC",
+      "away": "NOP",
+      "handicap": {
+        "text": "2.5",
+        "row": "away",
+        "price_home": 0.95,
+        "price_away": 0.95
+      },
+      "total": {
+        "text": "大228平",
+        "price_over": 0.94,
+        "price_under": 0.94
+      },
+      "moneyline": {
+        "price_home": 1.26,
+        "price_away": 0.7
+      },
+      "unresolved": []
+    }
+  ]
+}
