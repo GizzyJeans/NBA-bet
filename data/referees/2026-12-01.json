@@ -1,0 +1,16 @@
+{
+  "schema": "bethero-nba-referees/1",
+  "slate_et": "2026-12-01",
+  "seen_at": "2026-12-01T22:58:00+08:00",
+  "source": "Eric's screenshot of the referee-assignments page dated December 1, 2026, phone clock 10:58 (12-hour display; 22:58 Taipei = 09:58 ET, before the 10:00 ET time rule, so it was passed as --referees-posted-at). 8 games",
+  "games": [
+    "IND@CLE",
+    "MEM@PHI",
+    "ATL@MIA",
+    "NYK@CHI",
+    "TOR@HOU",
+    "LAC@PHX",
+    "MIN@POR",
+    "UTA@GSW"
+  ]
+}
