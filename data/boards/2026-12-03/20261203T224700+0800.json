@@ -1,0 +1,73 @@
+{
+  "schema": "bethero-nba-board/1",
+  "slate_et": "2026-12-03",
+  "platform_ts": "2026-12-03T22:47:00+08:00",
+  "ts_source": "screenshot_clock",
+  "source": "Eric's platform screenshot, phone clock 10:47 (12-hour display; 22:47 Taipei on 12-03: the image arrived at 22:48, the referee page beside it is dated December 3, and the platform lists only 12-04 games). Header NBA 美國職業籃球(3), all in view. Zoomed: handicaps 11+75 on MIA, 3.5 on CLE (away), 10-75 on POR; all totals 0.940/0.940; moneyline only CLE 0.600 / CHI 1.380",
+  "transcribed_by": "Claude",
+  "games": [
+    {
+      "tip": "2026-12-04T08:35:00+08:00",
+      "home": "MIA",
+      "away": "WAS",
+      "handicap": {
+        "text": "11+75",
+        "row": "home",
+        "price_home": 0.95,
+        "price_away": 0.95
+      },
+      "total": {
+        "text": "大231平",
+        "price_over": 0.94,
+        "price_under": 0.94
+      },
+      "moneyline": {
+        "price_home": "-",
+        "price_away": "-"
+      },
+      "unresolved": []
+    },
+    {
+      "tip": "2026-12-04T09:05:00+08:00",
+      "home": "CHI",
+      "away": "CLE",
+      "handicap": {
+        "text": "3.5",
+        "row": "away",
+        "price_home": 0.95,
+        "price_away": 0.95
+      },
+      "total": {
+        "text": "大237平",
+        "price_over": 0.94,
+        "price_under": 0.94
+      },
+      "moneyline": {
+        "price_home": 1.38,
+        "price_away": 0.6
+      },
+      "unresolved": []
+    },
+    {
+      "tip": "2026-12-04T11:05:00+08:00",
+      "home": "POR",
+      "away": "UTA",
+      "handicap": {
+        "text": "10-75",
+        "row": "home",
+        "price_home": 0.95,
+        "price_away": 0.95
+      },
+      "total": {
+        "text": "大225平",
+        "price_over": 0.94,
+        "price_under": 0.94
+      },
+      "moneyline": {
+        "price_home": "-",
+        "price_away": "-"
+      },
+      "unresolved": []
+    }
+  ]
+}
