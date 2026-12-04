@@ -74,3 +74,4 @@
 {"at": "2026-12-03T14:49:29.170863+00:00", "kind": "odds", "remaining": 452, "used": 48, "last": 6, "file": "data/raw/api.the-odds-api.com/20261203T144929Z_86c06b045f06.json.gz"}
 {"at": "2026-12-04T00:57:53.953612+00:00", "kind": "odds", "remaining": 446, "used": 54, "last": 6, "file": "data/raw/api.the-odds-api.com/20261204T005753Z_30ce657dab23.json.gz"}
 {"at": "2026-12-04T15:56:05.083978+00:00", "kind": "odds", "remaining": 440, "used": 60, "last": 6, "file": "data/raw/api.the-odds-api.com/20261204T155605Z_d1ebcf6f5e67.json.gz"}
+{"at": "2026-12-04T23:56:48.650607+00:00", "kind": "odds", "remaining": 434, "used": 66, "last": 6, "file": "data/raw/api.the-odds-api.com/20261204T235648Z_62f5a251d08a.json.gz"}
