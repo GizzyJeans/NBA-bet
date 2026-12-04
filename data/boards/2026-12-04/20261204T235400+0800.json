@@ -1,0 +1,52 @@
+{
+  "schema": "bethero-nba-board/1",
+  "slate_et": "2026-12-04",
+  "platform_ts": "2026-12-04T23:54:00+08:00",
+  "ts_source": "screenshot_clock",
+  "source": "Eric's platform screenshot, phone clock 11:54 (12-hour display; 23:54 Taipei on 12-04: the image arrived at 23:55, the referee page beside it is dated December 4, and the platform lists only 12-05 games). Header NBA 美國職業籃球(2), all in view; tip times 08:00 and 10:25 as printed. The platform prints SAN for SAS. Zoomed: handicaps 2+75 on PHI (away), 8.5 on SAN (away); totals 227.5 and 224平 at 0.940/0.940; no moneylines",
+  "transcribed_by": "Claude",
+  "games": [
+    {
+      "tip": "2026-12-05T08:00:00+08:00",
+      "home": "ATL",
+      "away": "PHI",
+      "handicap": {
+        "text": "2+75",
+        "row": "away",
+        "price_home": 0.95,
+        "price_away": 0.95
+      },
+      "total": {
+        "text": "大227.5",
+        "price_over": 0.94,
+        "price_under": 0.94
+      },
+      "moneyline": {
+        "price_home": "-",
+        "price_away": "-"
+      },
+      "unresolved": []
+    },
+    {
+      "tip": "2026-12-05T10:25:00+08:00",
+      "home": "DAL",
+      "away": "SAS",
+      "handicap": {
+        "text": "8.5",
+        "row": "away",
+        "price_home": 0.95,
+        "price_away": 0.95
+      },
+      "total": {
+        "text": "大224平",
+        "price_over": 0.94,
+        "price_under": 0.94
+      },
+      "moneyline": {
+        "price_home": "-",
+        "price_away": "-"
+      },
+      "unresolved": []
+    }
+  ]
+}
