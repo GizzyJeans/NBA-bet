@@ -1,0 +1,52 @@
+{
+  "schema": "bethero-nba-board/1",
+  "slate_et": "2026-12-05",
+  "platform_ts": "2026-12-05T22:29:00+08:00",
+  "ts_source": "screenshot_clock",
+  "source": "Eric's platform screenshot, phone clock 10:29 (12-hour display; 22:29 Taipei on 12-05: the image arrived at 22:30, the referee page beside it is dated December 5, and the platform lists only 12-06 games). Header NBA 美國職業籃球(2), all in view; tip times 08:25 and 11:00 as printed. Zoomed: handicaps 5.5 on BOS (away), 4平 on POR; totals 207-50 and 224平 at 0.940/0.940; moneylines BOS 0.470/DET 1.660, MEM 1.460/POR 0.560",
+  "transcribed_by": "Claude",
+  "games": [
+    {
+      "tip": "2026-12-06T08:25:00+08:00",
+      "home": "DET",
+      "away": "BOS",
+      "handicap": {
+        "text": "5.5",
+        "row": "away",
+        "price_home": 0.95,
+        "price_away": 0.95
+      },
+      "total": {
+        "text": "大207-50",
+        "price_over": 0.94,
+        "price_under": 0.94
+      },
+      "moneyline": {
+        "price_home": 1.66,
+        "price_away": 0.47
+      },
+      "unresolved": []
+    },
+    {
+      "tip": "2026-12-06T11:00:00+08:00",
+      "home": "POR",
+      "away": "MEM",
+      "handicap": {
+        "text": "4平",
+        "row": "home",
+        "price_home": 0.95,
+        "price_away": 0.95
+      },
+      "total": {
+        "text": "大224平",
+        "price_over": 0.94,
+        "price_under": 0.94
+      },
+      "moneyline": {
+        "price_home": 0.56,
+        "price_away": 1.46
+      },
+      "unresolved": []
+    }
+  ]
+}
