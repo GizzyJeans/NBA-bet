@@ -1,0 +1,31 @@
+{
+  "schema": "bethero-nba-board/1",
+  "slate_et": "2026-12-04",
+  "platform_ts": "2026-12-05T10:00:00+08:00",
+  "ts_source": "screenshot_clock",
+  "source": "Eric's platform screenshot, phone clock 10:00 (12-hour display; 10:00 Taipei on 12-05: the image arrived at 10:01, before the 10:25 tip). Header NBA 美國職業籃球(1): SAN@DAL only; this view has no 獨贏 column. The platform prints SAN for SAS. Handicap 9平 on SAN (away; was 8.5); total 225+50 at 0.940/0.940 (was 224平)",
+  "transcribed_by": "Claude",
+  "games": [
+    {
+      "tip": "2026-12-05T10:25:00+08:00",
+      "home": "DAL",
+      "away": "SAS",
+      "handicap": {
+        "text": "9平",
+        "row": "away",
+        "price_home": 0.95,
+        "price_away": 0.95
+      },
+      "total": {
+        "text": "大225+50",
+        "price_over": 0.94,
+        "price_under": 0.94
+      },
+      "moneyline": {
+        "price_home": "-",
+        "price_away": "-"
+      },
+      "unresolved": []
+    }
+  ]
+}
