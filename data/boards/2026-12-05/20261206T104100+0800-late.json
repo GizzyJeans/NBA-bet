@@ -1,0 +1,31 @@
+{
+  "schema": "bethero-nba-board/1",
+  "slate_et": "2026-12-05",
+  "platform_ts": "2026-12-06T10:41:00+08:00",
+  "ts_source": "screenshot_clock",
+  "source": "Eric's platform screenshot, phone clock 10:41 (12-hour display; 10:41 Taipei on 12-06: the image arrived at 10:42, before the 11:00 tip). Header NBA 美國職業籃球(1): MEM@POR only. Handicap 4平 on POR (unchanged); total 221.5 at 0.940/0.940 (was 224平); moneyline MEM 1.400 / POR 0.580 (was 1.460 / 0.560)",
+  "transcribed_by": "Claude",
+  "games": [
+    {
+      "tip": "2026-12-06T11:00:00+08:00",
+      "home": "POR",
+      "away": "MEM",
+      "handicap": {
+        "text": "4平",
+        "row": "home",
+        "price_home": 0.95,
+        "price_away": 0.95
+      },
+      "total": {
+        "text": "大221.5",
+        "price_over": 0.94,
+        "price_under": 0.94
+      },
+      "moneyline": {
+        "price_home": 0.58,
+        "price_away": 1.4
+      },
+      "unresolved": []
+    }
+  ]
+}
