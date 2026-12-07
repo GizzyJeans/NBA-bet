@@ -1,0 +1,94 @@
+{
+  "schema": "bethero-nba-board/1",
+  "slate_et": "2026-12-07",
+  "platform_ts": "2026-12-08T07:00:00+08:00",
+  "ts_source": "screenshot_clock",
+  "source": "Eric's platform screenshot, phone clock 7:00 (12-hour display; 07:00 Taipei on 12-08: the image arrived at 07:01, before the 08:05 first tip). Header NBA 美國職業籃球(4), all in view. The platform prints NO for NOP. Zoomed: handicaps 4-50 on IND (was 1+75), 6+25 on TOR, 3-25 on CHI, 3+25 on GSW (away); totals 234-50, 207平, 229-50, 234-50 at 0.940/0.940; moneylines CHA 1.810/TOR 0.430, BKN 1.260/CHI 0.660, GSW 0.700/NO 1.150, none on MIA@IND",
+  "transcribed_by": "Claude",
+  "games": [
+    {
+      "tip": "2026-12-08T08:05:00+08:00",
+      "home": "IND",
+      "away": "MIA",
+      "handicap": {
+        "text": "4-50",
+        "row": "home",
+        "price_home": 0.95,
+        "price_away": 0.95
+      },
+      "total": {
+        "text": "大234-50",
+        "price_over": 0.94,
+        "price_under": 0.94
+      },
+      "moneyline": {
+        "price_home": "-",
+        "price_away": "-"
+      },
+      "unresolved": []
+    },
+    {
+      "tip": "2026-12-08T08:35:00+08:00",
+      "home": "TOR",
+      "away": "CHA",
+      "handicap": {
+        "text": "6+25",
+        "row": "home",
+        "price_home": 0.95,
+        "price_away": 0.95
+      },
+      "total": {
+        "text": "大207平",
+        "price_over": 0.94,
+        "price_under": 0.94
+      },
+      "moneyline": {
+        "price_home": 0.43,
+        "price_away": 1.81
+      },
+      "unresolved": []
+    },
+    {
+      "tip": "2026-12-08T09:05:00+08:00",
+      "home": "CHI",
+      "away": "BKN",
+      "handicap": {
+        "text": "3-25",
+        "row": "home",
+        "price_home": 0.95,
+        "price_away": 0.95
+      },
+      "total": {
+        "text": "大229-50",
+        "price_over": 0.94,
+        "price_under": 0.94
+      },
+      "moneyline": {
+        "price_home": 0.66,
+        "price_away": 1.26
+      },
+      "unresolved": []
+    },
+    {
+      "tip": "2026-12-08T09:05:00+08:00",
+      "home": "NOP",
+      "away": "GSW",
+      "handicap": {
+        "text": "3+25",
+        "row": "away",
+        "price_home": 0.95,
+        "price_away": 0.95
+      },
+      "total": {
+        "text": "大234-50",
+        "price_over": 0.94,
+        "price_under": 0.94
+      },
+      "moneyline": {
+        "price_home": 1.15,
+        "price_away": 0.7
+      },
+      "unresolved": []
+    }
+  ]
+}
