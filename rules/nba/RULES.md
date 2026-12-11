@@ -1,6 +1,6 @@
 # Bethero NBA Rulebook
 
-**Version 0.6.13 · 2026-11-25 · Approved by Eric 2026-10-21 (Phase 1); implemented in `src/bethero_nba` (Phase 2); validated in [`VALIDATION.md`](VALIDATION.md) (Phase 3, awaiting Eric's review)**
+**Version 0.6.14 · 2026-12-11 · Approved by Eric 2026-10-21 (Phase 1); implemented in `src/bethero_nba` (Phase 2); validated in [`VALIDATION.md`](VALIDATION.md) (Phase 3, awaiting Eric's review)**
 
 Config: [`config.yaml`](config.yaml), cited as `cfg:section.key`. Changes: [`CHANGELOG.md`](CHANGELOG.md). Errors in Claude's own outputs: [`ERRATA.md`](../../ERRATA.md).
 
@@ -46,7 +46,7 @@ Prohibited in v1:
 4. ATS or over/under trend records, and narratives, as signals.
 5. Parlays, props, live bets, futures.
 6. Any stake output for a market whose format, settlement, or bankroll is not `CONFIRMED`.
-7. Automated access to the betting platform. Platform data comes only from Eric's screenshots (`CONFIRMED` 2026-10-21).
+7. Automated access to the betting platform. Platform data comes only from Eric's screenshots or the supervised read-only capture of R-4.2 (`CONFIRMED` 2026-10-21, widened 2026-12-11). No script, schedule or login ever touches the platform, and Claude never places a bet or fills a stake.
 
 ## 2. Scope (v1)
 
@@ -62,7 +62,7 @@ Prohibited in v1:
 | Item | Value | Label · source |
 |---|---|---|
 | Platform | Same as MLB/NPB | `CONFIRMED` · Eric 2026-10-21 |
-| Platform data | Eric's screenshots only; no automated access | `CONFIRMED` · Eric 2026-10-21 |
+| Platform data | Eric's screenshots, or a supervised read-only capture in his own Chrome (R-4.2); no other automated access | `CONFIRMED` · Eric 2026-10-21, widened 2026-12-11 |
 | Odds format | Hong Kong (net) odds | `CONFIRMED` · Eric 2026-10-21 (「賠率格式如附圖」). The screenshot's moneyline 0.56 / 1.4 fits only HK: Malay odds cannot exceed 1, decimal odds cannot be below 1 |
 | Markets shown | 獨贏 · 讓分 · 大小, plus 「更多玩法」 | `CONFIRMED` · screenshot 2026-10-21 |
 | Observed prices | 讓分 0.95 / 0.95 · 大小 0.94 / 0.94 · 獨贏 0.56 / 1.4 or `-` | screenshot 2026-10-21, N = 2 games; informational only (R-3.6) |
@@ -101,6 +101,7 @@ Prohibited in v1:
 
 - **R-4.1** Timestamps are stored in UTC (ISO-8601 with offset), displayed in Asia/Taipei, and converted with `zoneinfo`; fixed offsets are forbidden. A slate is keyed by its US Eastern date (MLB `eastern_date` convention); its games tip the next Taipei morning. US DST ends 2026-11-01 and resumes 2027-03-14 (tzdata, checked 2026-10-21): a 19:30 ET tip is 07:30 Taipei before 11-01, 08:30 from 11-01, and 07:30 again from 03-14. `cfg:time`
 - **R-4.2** A platform snapshot is one screenshot from Eric. `platform_ts` is the phone clock visible in the screenshot (`ts_source = screenshot_clock`). Without a visible clock it is the time the screenshot reached the session (`ts_source = received`, an upper bound). Each screenshot is transcribed to `data/boards/<slate>/<platform_ts>.json`; fields that cannot be read with certainty are listed under `unresolved`, and a market with an unresolved field gets `NB-FORMAT`. Screenshots themselves are not committed, because the repository is public.
+  - **Supervised capture** (Eric 2026-12-11: 「改規則讓你可以代抓」, scope 盤口和傷病報告都可以, evidence 一定要附截圖). Claude in Eric's own Chrome may read the platform's odds page and stand in for his screenshot, only when all hold: Eric is logged in himself and has asked for this capture; Claude never types credentials, never clicks a bet, stake or account control, and only reads the page; one capture per request, never scheduled or repeated on its own; and a screenshot of the captured page, with the page clock visible, reaches this analysis session (for example uploaded by Eric) so the transcription is checked against it as for any screenshot. Without that image the capture is not used. `platform_ts` is the page clock (`ts_source = screenshot_clock`), and the board's `source` says it was a supervised capture in Eric's Chrome.
 - **R-4.3** A US snapshot is one Odds API pull, taken when a screenshot arrives, plus the close pulls of R-14.3. Per-book `last_update` is kept. A quote older than `cfg:anchor.us_quote_max_age_min` at pull time is dropped.
 - **R-4.4** `|platform_ts − us_ts| ≤ cfg:snapshots.snapshot_max_skew_min`, and both before tip; otherwise `NB-STALE`.
 - **R-4.5** Passes are keyed to events, not clock times. A pass is FINAL-eligible for a game when (a) the official game-day injury report covering both teams has been published (for the second game of a back-to-back: the 1 p.m. local game-day status) and (b) that day's referee assignments are posted. `cfg:snapshots.require_gameday_report`, `cfg:snapshots.require_referee_assignments`. Referee assignments count as posted from `cfg:snapshots.referee_assignments_posted_by_et` ET on the game date (Eric 2026-10-27; the NBA posts them about 9 a.m. ET, Appendix A), or earlier when Eric's screenshot of official.nba.com shows them (`--referees-posted-at`). From one official report, a team's game-day status counts as published when all three hold:
@@ -160,7 +161,8 @@ Prohibited in v1:
 ## 9. Injuries and news
 
 - **R-9.1** Source of truth: the official NBA injury report (`cfg:injuries.source`), parsed into a per-player status timeline (report time, status, reason).
-  - It enters as the PDF Eric saves from official.nba.com in his browser; nothing fetches from NBA hosts automatically.
+  - It enters as the PDF Eric saves from official.nba.com in his browser; nothing fetches from NBA hosts automatically from this environment, and no WAF is worked around.
+  - Supervised capture (R-4.2 terms, Eric 2026-12-11): Claude in Eric's own Chrome may open the official report at his request and transcribe it. It counts only with the PDF itself, or a screenshot of every page used with the report time visible, reaching this session; the transcription goes in through `--injuries` with the report time as provenance.
   - `injuries.read_pdf` was built and checked on a real copy, the 2026-10-23 07:15 AM ET report: 85 player rows and 16 not-submitted rows, all as printed. It refuses any layout it has not seen.
   - The pass records the PDF's SHA-256. The PDF itself stays out of git.
   - A JSON transcription (format in README) is the fallback, with the report time as its provenance.
@@ -279,7 +281,7 @@ Confidence is informational; it never changes a stake.
 
 - **R-14.1** Every evaluated game × market × side, bet or not, is appended to a SHA-256 hash-chained JSONL ledger (`Codex-NPB src/codex_npb/ledger.py`). Each row holds: `platform_ts` and `ts_source`, `us_ts`, injury report time; platform notation, legs, prices; US consensus per line and per method; fair line; tier; EV ± σ_EV; divergence; reason codes; flags; confidence; model output; stake and mode; config version; code commit.
 - **R-14.2** Board files are committed before the first tip they cover. The commit time is the evidence of pricing time and is checked per game (`Codex-NPB src/codex_npb/pipeline_cli.py`, `_board_row_commit_times`).
-- **R-14.3** US close = the last US snapshot within `cfg:snapshots.close_snapshot_window_min` before tip. Tip has two readings, the board's and the Odds API commence time; the snapshot must fall within the window before both (the stricter reading, ERRATA E-014). Platform close = Eric's last screenshot before tip. Missing → CLV is N/A, never imputed.
+- **R-14.3** US close = the last US snapshot within `cfg:snapshots.close_snapshot_window_min` before tip. Tip has two readings, the board's and the Odds API commence time; the snapshot must fall within the window before both (the stricter reading, ERRATA E-014). Platform close = Eric's last screenshot (or R-4.2 capture) before tip. Missing → CLV is N/A, never imputed.
   - Raw snapshots never leave `data/raw` (D5), and a cloud container loses them on restart. So after every US pull (`fetch odds`, `analyze --live`), each latest decision whose close is that snapshot gets a `clv` ledger row: `CLV_US`, the decision's sequence and hash, and the snapshot's time, SHA-256 and the game's commence time. Derived values only, never quotes. `python -m bethero_nba.track --record-clv` writes any missing ones from the snapshots on disk. The tracking report reads these rows first (Eric 2026-11-23: 「長期累積CLV」).
 - **R-14.4** `CLV_line` = P(cover | bet line) − P(cover | platform closing line), both under the US closing fair distribution. *Why:* the platform moves the line, not the price, so price CLV is structurally 0.
 - **R-14.5** `CLV_US` = EV of the bet ticket under the US closing fair distribution at the platform price, plus its change since bet time. The close prices the ticket the way the pass did (Eric 2026-11-25: 「收盤 CLV改用 Tier B 換算」): Tier A when the close quotes every needed point with `cfg:tiers.tier_a_min_books` books; otherwise Tier B (R-6.4), the validated family pinned to the close's main line, which needs `cfg:anchor.consensus_min_books` books and must lie within `cfg:tiers.tier_b_max_gap`. A comparison family that does not move one way (VALIDATION.md §5 L8), or a family that cannot be pinned, leaves CLV N/A. Each `clv` ledger row records the tier used.

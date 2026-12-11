@@ -9,7 +9,7 @@ Follow `CLAUDE.md` invariants throughout. The mode is shadow: every stake is a �
 
 ## 1. Transcribe the board
 
-Eric's screenshot is the only platform source (RULES §1, item 7).
+Eric's screenshot is the platform source, or a supervised capture in his Chrome that arrives with a screenshot of the page and its clock (RULES §1 item 7, R-4.2). A capture that arrives as text only is not used: ask for the image.
 
 - **Slate.** `slate_et` is the US Eastern date of the games. Tips on the board are Taipei times: subtract 12 hours until 2026-11-01, and 13 hours from 2026-11-02 to 2027-03-13.
 - **`platform_ts`.**

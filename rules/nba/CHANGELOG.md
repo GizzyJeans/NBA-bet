@@ -2,6 +2,14 @@
 
 Every change to `RULES.md` or `config.yaml`. A `CONFIRM` value changes only on Eric's explicit message (date recorded). An `UNVALIDATED` value changes only with evidence: source, N, date range, method, CI (RULES §17).
 
+## 0.6.14 · 2026-12-11
+
+- RULES §1 item 7, §3.1, R-4.2, R-9.1, R-14.3; config `platform.data_source` and `platform.automated_access`; CLAUDE.md invariant 8: a supervised read-only capture in Eric's own Chrome may stand in for his screenshot, for the platform board and for the official injury report. Eric 2026-12-11: 「改規則讓你可以代抓」; scope and evidence chosen by Eric the same day: 盤口和傷病報告都可以, 一定要附截圖.
+  - Conditions: Eric is logged in himself and asks for each capture; read only, never credentials, bets, stakes or account controls; one capture per request, never scheduled; a screenshot of the page with its clock (or the injury PDF, or screenshots of its pages with the report time) must reach the analysis session, and without it the capture is not used.
+  - Why the image is required: the analysis session cannot see Eric's Chrome, and P2 provenance needs something to check the transcription against (R-6.6: board misreads are the main source of large false EVs).
+  - Unchanged: nothing in this environment fetches the platform or NBA hosts; no WAF is worked around; screenshots and PDFs stay out of git.
+- Consequence for bets: none by itself; it widens where a board or an injury report may come from, under the same checks.
+
 ## 0.6.13 · 2026-11-25
 
 - R-14.5: the US close now prices a ticket the way the pass did. Tier A when the close quotes every point the ticket needs; otherwise Tier B (R-6.4), the validated family pinned to the close's main line. Eric 2026-11-25: 「收盤 CLV改用 Tier B 換算」.

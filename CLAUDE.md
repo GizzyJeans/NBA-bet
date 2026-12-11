@@ -20,8 +20,8 @@ Eric runs this project. Talk to him in Traditional Chinese (繁體中文). Code,
 6. **Every no-bet has a code (P4).** Codes come from RULES §15, which must equal `edge.CODES` (a test checks this). A new code needs a rule, the table row and a test.
 7. **Shadow mode** until Eric's explicit go-live message (R-12.7). `cfg:golive` readiness (strict, Eric 2026-10-23) is reported by `settle`. It never changes the mode by itself, and neither does Claude.
 8. **Data access.**
-   - Platform data comes only from Eric's screenshots. Never automate the platform.
-   - Nothing fetches from NBA hosts automatically, and WAFs are never worked around. The injury report is the PDF Eric saves (R-9.1). Listed players' minutes come from ESPN box scores via sportsdataverse or from Eric's game-log screenshots, never from Sports Reference (R-9.3).
+   - Platform data comes only from Eric's screenshots or a supervised read-only capture in his own Chrome with a screenshot attached (R-4.2, Eric 2026-12-11). Otherwise never automate the platform: no scripts, schedules, logins, bets or stake fields.
+   - Nothing fetches from NBA hosts automatically, and WAFs are never worked around. The injury report is the PDF Eric saves, or a supervised capture in his Chrome with the PDF or page screenshots attached (R-9.1). Listed players' minutes come from ESPN box scores via sportsdataverse or from Eric's game-log screenshots, never from Sports Reference (R-9.3).
    - Network calls need `--live` (R-4.7) and go through the per-host rate limit, with the User-Agent naming the repository and never Eric's email.
    - `ODDS_API_KEY` is read from the environment only. Never print it or commit it.
    - The budget guard (`us_odds.*`) is never bypassed.

@@ -12,8 +12,8 @@
 # Change control: RULES.md §17. Every change bumps meta.version and adds a CHANGELOG entry.
 
 meta:
-  version: 0.6.13
-  updated: 2026-11-25
+  version: 0.6.14
+  updated: 2026-12-11
   rules: rules/nba/RULES.md
   changelog: rules/nba/CHANGELOG.md
 
@@ -51,13 +51,13 @@ platform:
     status: CONFIRMED
     source: "Eric 2026-10-21: 1,2,3 同個平台"
   data_source:
-    value: eric_screenshots
+    value: eric_screenshots_or_supervised_capture
     status: CONFIRMED
-    source: "Eric 2026-10-21: 一律以我貼給你的截圖為準"
+    source: "Eric 2026-10-21: 一律以我貼給你的截圖為準; widened by Eric 2026-12-11: 「改規則讓你可以代抓」; scope and evidence chosen by Eric the same day: 盤口和傷病報告都可以, 一定要附截圖 (RULES R-4.2)"
   automated_access:
-    value: false
+    value: supervised_read_only
     status: CONFIRMED
-    source: "Eric 2026-10-21 (screenshots only); brief: never automate platform access"
+    source: "Eric 2026-10-21 (screenshots only; brief: never automate platform access); Eric 2026-12-11: 「改規則讓你可以代抓」; scope and evidence chosen by Eric the same day: 盤口和傷病報告都可以, 一定要附截圖. Only the read-only capture of R-4.2: no scripts, schedules, logins, bets or stake fields"
   odds_format:
     value: HK
     status: CONFIRMED
