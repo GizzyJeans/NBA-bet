@@ -1,0 +1,31 @@
+{
+  "schema": "bethero-nba-board/1",
+  "slate_et": "2026-12-11",
+  "platform_ts": "2026-12-11T23:03:47+08:00",
+  "ts_source": "screenshot_clock",
+  "source": "Supervised capture in Eric's own Chrome (RULES R-4.2, rules 0.6.14; Eric 2026-12-11 「改規則讓你可以代抓」, logged in himself, read only). The page screenshot, page clock 2026-12-11 23:03:47 +0800, reached this session through Eric's Google Drive (file NBA_board_2026-12-11T230347+0800.jpg) and was checked against this transcription here. Header NBA 美國職業籃球(1): SAN@BOS only. The platform prints SAN for SAS. Handicap 2-75 on SAN (away); total 214-50 at 0.940/0.940; no moneyline",
+  "transcribed_by": "Claude",
+  "games": [
+    {
+      "tip": "2026-12-12T09:05:00+08:00",
+      "home": "BOS",
+      "away": "SAS",
+      "handicap": {
+        "text": "2-75",
+        "row": "away",
+        "price_home": 0.95,
+        "price_away": 0.95
+      },
+      "total": {
+        "text": "大214-50",
+        "price_over": 0.94,
+        "price_under": 0.94
+      },
+      "moneyline": {
+        "price_home": "-",
+        "price_away": "-"
+      },
+      "unresolved": []
+    }
+  ]
+}
